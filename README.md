@@ -24,11 +24,11 @@ Glow Pro is $5 once, with no subscription, on up to three PCs. It adds:
 - unlimited pages
 - every widget, including PC stats and network
 - the Aurora, Waves and Flow backgrounds
-- glass cards and colours from your album art
+- glass cards and colors from your album art
 - backups, export and import
 - add-ons from the marketplace
 
-Pro needs a licence key. [Buy one](https://glow.viper.codes/buy), then enter it in Glow under **Settings › Glow Pro**. If you already have Glow installed, Pro takes its place and keeps your dashboard.
+Pro needs a license key. [Buy one](https://glow.viper.codes/buy), then enter it in Glow under **Settings › Glow Pro**. If you already have Glow installed, Pro takes its place and keeps your dashboard.
 
 ## Updates
 
